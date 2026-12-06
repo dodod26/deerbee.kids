@@ -18,6 +18,21 @@
 <meta name="apple-mobile-web-app-title" content="DeerBee">
 <title>Cerita Anak DeerBee</title>
 <link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@600;700&display=swap">
+<style>
+:root{--bg:#fff6ec;--bg-soft:#ffeef5;--ink:#4a2e35;--ink-soft:#8a6670;--accent:#e75480}
+body{background:radial-gradient(1100px 480px at 85% -120px,var(--bg-soft),transparent 70%),var(--bg);font-family:'Nunito',system-ui,sans-serif;color:var(--ink)}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 40px}
+h1{font-family:'Baloo 2','Nunito',sans-serif;font-weight:800;font-size:clamp(30px,6vw,44px);line-height:1.1;color:var(--accent);text-align:center}
+.page-subtitle{font-family:'Baloo 2','Nunito',sans-serif;font-weight:700;font-size:clamp(15px,2.6vw,18px);color:var(--ink-soft);text-align:center}
+.track{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:18px 4px 6px}
+.card{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 10px 24px rgba(150,70,100,0.18);text-decoration:none}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 30%;display:block}
+.card .judul{background:var(--band,#888);color:#fff;font-family:'Baloo 2','Nunito',sans-serif;font-weight:700;font-size:clamp(14.5px,2.4vw,18px);line-height:1.25;padding:12px 12px 14px;min-height:84px;text-align:center;display:flex;align-items:center;justify-content:center;text-shadow:0 1px 2px rgba(0,0,0,0.25)}
+.card:active{transform:scale(0.97)}
+@media (min-width:640px){.card .judul{min-height:88px}}
+@media (prefers-color-scheme:dark){:root{--bg:#221419;--bg-soft:#2e1a22;--ink:#ffe9ef;--ink-soft:#e8b9c4}}
+</style>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
@@ -27,7 +42,7 @@ if ('serviceWorker' in navigator) {
 </script>
 </head>
 <body>
- 
+
 <p class="page-hello" id="pageHello"></p>
 <script>
 (function(){
@@ -38,87 +53,50 @@ if(el) el.textContent = '👋 Halo, ' + n + '!';
 }
 })();
 </script>
+<div class="wrap">
 <h1>📚 Cerita Anak DeerBee</h1>
 <p class="page-subtitle">Pilih cerita yang ingin dibaca</p>
- 
-<a class="menu" href="stories/milo-detektif.html">
-📖 Milo Si Kucing Detektif
-</a>
 
-<a class="menu" href="stories/piko-pelukis-awan.html">
-📖 Piko Panda Si Pelukis Awan
-</a>
-
-<a class="menu" href="stories/lulu-lebah-berbagi.html">
-📖 Lulu Si Lebah Kecil yang Suka Berbagi
-</a>
-
-<a class="menu" href="stories/kiko-kura-kura-pantang-menyerah.html">
-📖 Kiko Si Kura-Kura Kecil yang Pantang Menyerah
-</a>
-
-<a class="menu" href="stories/bimo-beruang-belajar-sabar.html">
-🐻 Bimo Si Beruang Kecil yang Belajar Sabar
-</a>
-
-<a class="menu" href="stories/gilang-gajah-belajar-lembut.html">
-🐘 Gilang Si Gajah Kecil yang Belajar Lembut
-</a>
-<a class="menu" href="stories/didi-landak-punya-teman.html">
-🦔 Didi Si Landak Kecil yang Ingin Punya Teman
-</a>
-<a class="menu" href="stories/riko-rubah-belajar-jujur.html">
-🦊 Riko Si Rubah Kecil yang Belajar Jujur
-</a>
-<a class="menu" href="stories/toto-katak-belajar-bernyanyi.html">
-🐸 Toto Si Katak Kecil yang Belajar Bernyanyi
-</a>
-<a class="menu" href="stories/koko-ayam-belajar-bangun-pagi.html">
-🐣 Koko Si Ayam Kecil yang Belajar Bangun Pagi
-</a>
-<a class="menu" href="stories/nana-koala-belajar-mandiri.html">
-🐨 Nana Si Koala Kecil yang Belajar Mandiri
-</a>
-<a class="menu" href="stories/ola-ulat-menjadi-kupu-kupu.html">
-🐛 Ola Si Ulat Kecil yang Menjadi Kupu-Kupu
-</a>
-<a class="menu" href="stories/seli-siput-belajar-percaya-diri.html">
-🐌 Seli Si Siput Kecil yang Belajar Percaya Diri
-</a>
-<a class="menu" href="stories/pingu-penguin-belajar-berenang.html">
-🐧 Pingu Si Penguin Kecil yang Belajar Berenang
-</a>
-<a class="menu" href="stories/zaza-zebra-belajar-minta-maaf.html">
-🦓 Zaza Si Zebra Kecil yang Belajar Minta Maaf
-</a>
-<a class="menu" href="stories/gira-jerapah-belajar-makan-sayur.html">
-🦒 Gira Si Jerapah Kecil yang Belajar Makan Sayur
-</a>
-<a class="menu" href="stories/tara-tupai-belajar-menabung.html">
-🐿️ Tara Si Tupai Kecil yang Belajar Menabung
-</a>
-<a class="menu" href="stories/rara-rusa-belajar-meminta-tolong.html">
-🦌 Rara Si Rusa Kecil yang Belajar Meminta Tolong
-</a>
+<div class="track">
+<a class="card" style="--band:#9c6221" href="stories/milo-detektif.html"><img src="assets/cerita/milo/hal01.jpg" alt="Cover cerita Milo Si Kucing Detektif" loading="lazy"><span class="judul">Milo Si Kucing Detektif</span></a>
+<a class="card" style="--band:#4e779c" href="stories/piko-pelukis-awan.html"><img src="assets/cerita/piko/hal01.jpg" alt="Cover cerita Piko Panda Si Pelukis Awan" loading="lazy"><span class="judul">Piko Panda Si Pelukis Awan</span></a>
+<a class="card" style="--band:#8a7745" href="stories/lulu-lebah-berbagi.html"><img src="assets/cerita/lulu/hal01.jpg" alt="Cover cerita Lulu Si Lebah Kecil yang Suka Berbagi" loading="lazy"><span class="judul">Lulu Si Lebah Kecil yang Suka Berbagi</span></a>
+<a class="card" style="--band:#867343" href="stories/kiko-kura-kura-pantang-menyerah.html"><img src="assets/cerita/kiko/hal01.jpg" alt="Cover cerita Kiko Si Kura-Kura Kecil yang Pantang Menyerah" loading="lazy"><span class="judul">Kiko Si Kura-Kura Kecil yang Pantang Menyerah</span></a>
+<a class="card" style="--band:#94704a" href="stories/bimo-beruang-belajar-sabar.html"><img src="assets/cerita/bimo/hal01.jpg" alt="Cover cerita Bimo Si Beruang Kecil yang Belajar Sabar" loading="lazy"><span class="judul">Bimo Si Beruang Kecil yang Belajar Sabar</span></a>
+<a class="card" style="--band:#808341" href="stories/gilang-gajah-belajar-lembut.html"><img src="assets/cerita/gilang/hal01.jpg" alt="Cover cerita Gilang Si Gajah Kecil yang Belajar Lembut" loading="lazy"><span class="judul">Gilang Si Gajah Kecil yang Belajar Lembut</span></a>
+<a class="card" style="--band:#8a7845" href="stories/didi-landak-punya-teman.html"><img src="assets/cerita/didi-landak-punya-teman/hal01.jpg" alt="Cover cerita Didi Si Landak Kecil yang Ingin Punya Teman" loading="lazy"><span class="judul">Didi Si Landak Kecil yang Ingin Punya Teman</span></a>
+<a class="card" style="--band:#9e6740" href="stories/riko-rubah-belajar-jujur.html"><img src="assets/cerita/riko-rubah-belajar-jujur/hal01.jpg" alt="Cover cerita Riko Si Rubah Kecil yang Belajar Jujur" loading="lazy"><span class="judul">Riko Si Rubah Kecil yang Belajar Jujur</span></a>
+<a class="card" style="--band:#6f7b3e" href="stories/toto-katak-belajar-bernyanyi.html"><img src="assets/cerita/toto-katak-belajar-bernyanyi/hal01.jpg" alt="Cover cerita Toto Si Katak Kecil yang Belajar Bernyanyi" loading="lazy"><span class="judul">Toto Si Katak Kecil yang Belajar Bernyanyi</span></a>
+<a class="card" style="--band:#906c48" href="stories/koko-ayam-belajar-bangun-pagi.html"><img src="assets/cerita/koko-ayam-belajar-bangun-pagi/hal01.jpg" alt="Cover cerita Koko Si Ayam Kecil yang Belajar Bangun Pagi" loading="lazy"><span class="judul">Koko Si Ayam Kecil yang Belajar Bangun Pagi</span></a>
+<a class="card" style="--band:#748040" href="stories/nana-koala-belajar-mandiri.html"><img src="assets/cerita/nana-koala-belajar-mandiri/hal01.jpg" alt="Cover cerita Nana Si Koala Kecil yang Belajar Mandiri" loading="lazy"><span class="judul">Nana Si Koala Kecil yang Belajar Mandiri</span></a>
+<a class="card" style="--band:#618140" href="stories/ola-ulat-menjadi-kupu-kupu.html"><img src="assets/cerita/ola-ulat-menjadi-kupu-kupu/hal01.jpg" alt="Cover cerita Ola Si Ulat Kecil yang Menjadi Kupu-Kupu" loading="lazy"><span class="judul">Ola Si Ulat Kecil yang Menjadi Kupu-Kupu</span></a>
+<a class="card" style="--band:#94784a" href="stories/seli-siput-belajar-percaya-diri.html"><img src="assets/cerita/seli-siput-belajar-percaya-diri/hal01.jpg" alt="Cover cerita Seli Si Siput Kecil yang Belajar Percaya Diri" loading="lazy"><span class="judul">Seli Si Siput Kecil yang Belajar Percaya Diri</span></a>
+<a class="card" style="--band:#4f619e" href="stories/pingu-penguin-belajar-berenang.html"><img src="assets/cerita/pingu-penguin-belajar-berenang/hal01.jpg" alt="Cover cerita Pingu Si Penguin Kecil yang Belajar Berenang" loading="lazy"><span class="judul">Pingu Si Penguin Kecil yang Belajar Berenang</span></a>
+<a class="card" style="--band:#7f7b40" href="stories/zaza-zebra-belajar-minta-maaf.html"><img src="assets/cerita/zaza-zebra-belajar-minta-maaf/hal01.jpg" alt="Cover cerita Zaza Si Zebra Kecil yang Belajar Minta Maaf" loading="lazy"><span class="judul">Zaza Si Zebra Kecil yang Belajar Minta Maaf</span></a>
+<a class="card" style="--band:#7f7940" href="stories/gira-jerapah-belajar-makan-sayur.html"><img src="assets/cerita/gira-jerapah-belajar-makan-sayur/hal01.jpg" alt="Cover cerita Gira Si Jerapah Kecil yang Belajar Makan Sayur" loading="lazy"><span class="judul">Gira Si Jerapah Kecil yang Belajar Makan Sayur</span></a>
+<a class="card" style="--band:#9e724f" href="stories/tara-tupai-belajar-menabung.html"><img src="assets/cerita/tara-tupai-belajar-menabung/hal01.jpg" alt="Cover cerita Tara Si Tupai Kecil yang Belajar Menabung" loading="lazy"><span class="judul">Tara Si Tupai Kecil yang Belajar Menabung</span></a>
+<a class="card" style="--band:#8d7e46" href="stories/rara-rusa-belajar-meminta-tolong.html"><img src="assets/cerita/rara-rusa-belajar-meminta-tolong/hal01.jpg" alt="Cover cerita Rara Si Rusa Kecil yang Belajar Meminta Tolong" loading="lazy"><span class="judul">Rara Si Rusa Kecil yang Belajar Meminta Tolong</span></a>
+</div>
 
 <a class="btn-back" href="index.html">
 🏠 Kembali ke Beranda
 </a>
- 
+</div>
+
 <audio id="bgMusic" src="assets/musik/bgm.mp3" loop></audio>
 <button id="musicToggle" onclick="toggleMusic()">🔇</button>
- 
+
 <script>
 const audio = document.getElementById('bgMusic');
 const btn = document.getElementById('musicToggle');
 let playing = false;
- 
+
 function onPlaySuccess(){
 btn.textContent = '🎵';
 btn.style.animation = 'none';
 playing = true;
 }
- 
+
 function startMusic(){
 if(!playing){
 audio.play().then(onPlaySuccess).catch(()=>{});
